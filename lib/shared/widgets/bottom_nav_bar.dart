@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';
 import 'package:miscion_app/modules/home/view/home_view.dart';
+import 'package:miscion_app/modules/live/view/live_view.dart';
+import 'package:miscion_app/modules/sermons/view/sermons_view.dart';
 import '../../core/constants/app_colors.dart';
 import '../../routes/app_routes.dart';
 
@@ -17,8 +19,8 @@ class _MainLayoutState extends State<MainLayout> {
 
   final List<Widget> _pages = [
     const HomeView(),
-    const _PageWrapper(title: 'Live'),
-    const _PageWrapper(title: 'Programmes'),
+    const LiveView(),
+    const SermonsView(),
     const _PageWrapper(title: 'Profil'),
   ];
   
